@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add Project</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+    }
+    form {
+        background: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        max-width: 400px;
+        width: 100%;
+        animation: fadeIn 1s ease-in-out;
+    }
+    input[type="text"], input[type="submit"] {
+        width: calc(100% - 20px);
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        transition: all 0.3s ease;
+    }
+    input[type="text"]:focus {
+        border-color: #007BFF;
+        box-shadow: 0 0 8px rgba(0, 123, 255, 0.2);
+    }
+    input[type="submit"] {
+        background: #007BFF;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+    }
+    input[type="submit"]:hover {
+        background: #0056b3;
+    }
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    @media (max-width: 600px) {
+        form {
+            padding: 15px;
+        }
+        input[type="text"], input[type="submit"] {
+            padding: 8px;
+        }
+    }
+</style>
+</head>
+<body>
+    <form action="AddProject" method="post">
+        <input type="text" name="projectName" placeholder="Enter Project name" required>
+        <input type="text" name="projectDetails" placeholder="Enter Project Details" required>
+        <input type="text" name="projectAddress" placeholder="Enter Project Address" required>
+        <input type="text" name="city" placeholder="Enter city" required>
+        <input type="text" name="pincode" placeholder="Enter pincode" required>
+        <input type="text" name="state" placeholder="Enter the state" required>
+        <input type="text" name="latitude" placeholder="Enter the latitude" required>
+        <input type="text" name="longitude" placeholder="Enter the longitude" required>
+        <input type="text" name="projectCost" placeholder="Enter Project cost" required>
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
